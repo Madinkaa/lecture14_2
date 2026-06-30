@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Todo List (Next.js)
 
-## Getting Started
+Простое, красивое и функциональное приложение списка задач на **Next.js 16 + TypeScript + Tailwind CSS**.
 
-First, run the development server:
+## Что сделано
+
+- ✅ Добавление задач (Enter или кнопка)
+- ✅ Отметка выполнения (чекбокс с анимацией)
+- ✅ Удаление задач (появляется при наведении)
+- ✅ Фильтрация: Все / Активные / Выполненные
+- ✅ Сохранение в `localStorage`
+- ✅ Очистка выполненных задач
+- ✅ Адаптивный дизайн (Tailwind CSS)
+- ✅ Тёмная тема (авто по системе)
+
+## Запуск локально
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Открыть [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Следующие шаги (GitHub + Vercel)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 1. Создать репозиторий на GitHub
 
-## Learn More
+**Вариант A — через GitHub CLI (если установлен):**
+```bash
+gh repo create lecture14_2 --public --source=. --push
+```
 
-To learn more about Next.js, take a look at the following resources:
+**Вариант B — вручную:**
+1. Зайди на [github.com/new](https://github.com/new)
+2. Название: `lecture14_2`
+3. Не инициализируй README (уже есть)
+4. Скопируй команды для пуша:
+```bash
+git remote add origin https://github.com/ТВОЙ_НИКНЕЙМ/lecture14_2.git
+git branch -M main
+git push -u origin main
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 2. Задеплоить на Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Вариант A — через Vercel CLI:**
+```bash
+npx vercel@latest
+```
 
-## Deploy on Vercel
+**Вариант B — через сайт:**
+1. Зайди на [vercel.com/new](https://vercel.com/new)
+2. Импортируй репозиторий `lecture14_2`
+3. Нажми **Deploy**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Создано с помощью **Vibe Code** 🚀
